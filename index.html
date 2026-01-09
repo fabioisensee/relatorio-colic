@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatório Estratégico COLIC 2025</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    body { background: linear-gradient(135deg, #0a1628 0%, #0d2137 50%, #0a1628 100%); min-height: 100vh; }
+    .card { background: rgba(0, 0, 0, 0.3); }
+    .section { background: rgba(13, 33, 55, 0.6); }
+    .text-label { color: #8fa8c2; font-weight: 500; letter-spacing: 0.05em; }
+    .text-muted { color: #7a9bb8; }
+    .text-dim { color: #5a7a94; }
+    .text-sub { color: #a0b4c8; }
+    .green { color: #00d4aa; }
+    .blue { color: #00b8d4; }
+    .yellow { color: #f0b800; }
+    .purple { color: #a855f7; }
+    .pink { color: #ff6b9d; }
+    .orange { color: #ff9500; }
+    .bg-green { background: #00d4aa; }
+    .bg-blue { background: #00b8d4; }
+    .bg-yellow { background: #f0b800; }
+    .bg-purple { background: #a855f7; }
+    .bg-pink { background: #ff6b9d; }
+    .bg-red { background: #ff4757; }
+    .bar-chart { display: flex; align-items: flex-end; justify-content: space-between; height: 120px; }
+    .bar { width: 28px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%); transition: all 0.3s; }
+    .bar:hover { transform: scaleY(1.05); filter: brightness(1.2); }
+    .progress-bar { height: 12px; background: rgba(0, 212, 170, 0.2); border-radius: 6px; overflow: hidden; }
+    .progress-fill { height: 100%; border-radius: 6px; }
+  </style>
+</head>
+<body class="p-4">
+  <div class="max-w-7xl mx-auto space-y-4">
+    
+    <!-- HEADER -->
+    <header class="rounded-xl p-5" style="background: linear-gradient(135deg, rgba(0, 212, 170, 0.08) 0%, rgba(0, 150, 200, 0.04) 100%); border: 1px solid rgba(0, 212, 170, 0.2);">
+      <div class="flex flex-wrap justify-between items-center gap-4">
+        <div>
+          <div class="text-xs tracking-widest font-semibold mb-1 orange">RELATÓRIO DE GESTÃO EXECUTIVO</div>
+          <h1 class="text-2xl font-bold text-white">RELATÓRIO ESTRATÉGICO COLIC</h1>
+          <p class="text-xs text-muted">Coordenação de Licitações e Contratos • FAPEX • 2025</p>
+        </div>
+        <div class="flex gap-3">
+          <div class="rounded-lg px-4 py-3 text-center min-w-[130px]" style="background: rgba(0, 212, 170, 0.1); border: 1px solid rgba(0, 212, 170, 0.3);">
+            <div class="text-2xl font-bold green">R$ 97,2M</div>
+            <div class="text-xs text-sub">Pagamentos 2025</div>
+            <div class="text-xs text-muted">+10,0% vs 2024</div>
+          </div>
+          <div class="rounded-lg px-4 py-3 text-center min-w-[130px]" style="background: rgba(0, 184, 212, 0.1); border: 1px solid rgba(0, 184, 212, 0.3);">
+            <div class="text-2xl font-bold blue">537</div>
+            <div class="text-xs text-sub">Contratos Vigentes</div>
+            <div class="text-xs text-muted">-15,2% vs 2024</div>
+          </div>
+          <div class="rounded-lg px-4 py-3 text-center min-w-[130px]" style="background: rgba(240, 184, 0, 0.1); border: 1px solid rgba(240, 184, 0, 0.3);">
+            <div class="text-2xl font-bold yellow">53</div>
+            <div class="text-xs text-sub">Seleções Públicas</div>
+            <div class="text-xs text-muted">32 homologadas (60,4%)</div>
+          </div>
+          <div class="rounded-lg px-4 py-3 text-center min-w-[130px]" style="background: rgba(168, 85, 247, 0.1); border: 1px solid rgba(168, 85, 247, 0.3);">
+            <div class="text-2xl font-bold purple">44,5 <span class="text-sm">dias</span></div>
+            <div class="text-xs text-sub">Tempo Médio</div>
+            <div class="text-xs green">↓ 20,7% (Melhoria)</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- KPIs PRINCIPAIS - 5 CARDS -->
+    <div class="grid grid-cols-5 gap-3">
+      <!-- CONTRATOS VIGENTES -->
+      <div class="card rounded-lg p-4">
+        <div class="text-xs text-label mb-2">CONTRATOS VIGENTES 2025</div>
+        <div class="text-3xl font-bold blue mb-2">537</div>
+        <div class="text-xs text-white mb-1">147 novos | 390 pré-existentes</div>
+        <div class="text-xs pink font-medium">▼ -15,2% <span class="text-sub font-normal">vs 2024</span></div>
+      </div>
+
+      <!-- VALOR CARTEIRA -->
+      <div class="card rounded-lg p-4">
+        <div class="text-xs text-label mb-2">VALOR EM CARTEIRA</div>
+        <div class="text-3xl font-bold blue mb-1">R$ 222,7M</div>
+        <div class="text-xs text-white">Contratos ativos em 2025</div>
+        <div class="text-xs text-sub mt-0.5">Ciclo quinquenal de renovações</div>
+      </div>
+
+      <!-- PAGAMENTOS -->
+      <div class="card rounded-lg p-4">
+        <div class="text-xs text-label mb-2">PAGAMENTOS PROCESSADOS</div>
+        <div class="text-3xl font-bold green mb-1">R$ 97,2M</div>
+        <div class="text-xs text-white">8.621 lançamentos de NFs</div>
+        <div class="text-xs green font-medium mt-0.5">▲ +10,0% <span class="text-sub font-normal">vs 2024</span></div>
+      </div>
+
+      <!-- VOLUME CONTRATADO -->
+      <div class="card rounded-lg p-4">
+        <div class="text-xs text-label mb-2">SELEÇÕES PÚBLICAS</div>
+        <div class="text-3xl font-bold yellow mb-1">53</div>
+        <div class="text-xs text-white">Homologadas: 32 (60,4%)</div>
+        <div class="flex items-center gap-1 mt-1">
+          <span class="text-xs px-1.5 py-0.5 rounded yellow font-medium" style="background: rgba(240, 184, 0, 0.2);">Taxa Sucesso</span>
+          <span class="text-xs pink font-medium">-28,8 p.p.</span>
+        </div>
+      </div>
+
+      <!-- TEMPO MÉDIO -->
+      <div class="card rounded-lg p-4">
+        <div class="text-xs text-label mb-2">TEMPO MÉDIO CERTAMES</div>
+        <div class="text-3xl font-bold purple mb-1">44,5 <span class="text-lg">dias</span></div>
+        <div class="text-xs text-white">Chegada até homologação</div>
+        <div class="flex gap-2 mt-1 text-xs">
+          <span class="green font-medium">▼ 20,7%</span>
+          <span class="text-sub">Meta 2026: 42 dias</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTEXTO ESTRATÉGICO -->
+    <div class="section rounded-xl p-5" style="border: 1px solid rgba(0, 184, 212, 0.2);">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background: linear-gradient(135deg, #00b8d4, #a855f7);">
+          <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+        </div>
+        <h2 class="text-base font-semibold text-white">Contexto do Exercício 2025</h2>
+      </div>
+      <div class="text-sm text-sub leading-relaxed">
+        <p>O exercício foi marcado pela <strong class="green">evolução no volume de pagamentos processados</strong>, que atingiu R$ 97,2 milhões (+10% vs 2024). No âmbito contratual, observou-se redução no volume de novas contratações, fenômeno explicado pelo <strong class="text-white">ciclo quinquenal de renovações</strong> que concentrou grande número de assinaturas no exercício anterior (2024), quando ~200 contratos de PJ completaram 5 anos e foram renovados simultaneamente. A redução de 62% no volume de novos contratos (387→147) <strong class="yellow">não indica queda de performance</strong>, mas reflete este ciclo natural. Destaca-se a <strong class="green">redução de 20,7% no tempo médio</strong> de conclusão das seleções públicas.</p>
+      </div>
+    </div>
+
+    <!-- PAGAMENTOS MENSAIS + TOP FORNECEDORES -->
+    <div class="grid grid-cols-3 gap-4">
+      <!-- Gráfico de Pagamentos -->
+      <div class="col-span-2 section rounded-xl p-5" style="border: 1px solid rgba(0, 212, 170, 0.2);">
+        <div class="text-base font-semibold text-white mb-1">PAGAMENTOS MENSAIS | 2025</div>
+        <div class="text-xs text-muted mb-4">TOTAL PROCESSADO: R$ 97,2 MI • 8.621 LANÇAMENTOS • +10% VS 2024</div>
+        
+        <div style="display: flex; align-items: flex-end; justify-content: space-between; height: 140px; padding: 0 10px;" class="mb-3">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">8,2</div>
+            <div style="width: 32px; height: 82px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Jan</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">6,1</div>
+            <div style="width: 32px; height: 61px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Fev</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">7,3</div>
+            <div style="width: 32px; height: 73px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Mar</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">6,9</div>
+            <div style="width: 32px; height: 69px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Abr</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">6,3</div>
+            <div style="width: 32px; height: 63px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Mai</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">6,6</div>
+            <div style="width: 32px; height: 66px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Jun</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">7,4</div>
+            <div style="width: 32px; height: 74px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Jul</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">7,6</div>
+            <div style="width: 32px; height: 76px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Ago</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">7,5</div>
+            <div style="width: 32px; height: 75px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Set</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">7,8</div>
+            <div style="width: 32px; height: 78px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Out</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">7,5</div>
+            <div style="width: 32px; height: 75px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Nov</div>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+            <div class="text-xs font-bold green">13,8</div>
+            <div style="width: 32px; height: 138px; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #00d4aa 0%, #00b8d4 100%);"></div>
+            <div class="text-xs text-muted">Dez</div>
+          </div>
+        </div>
+
+        <div class="card rounded-lg p-3 text-xs text-sub" style="background: rgba(0,0,0,0.4);">
+          <span class="green font-medium">Capacidade operacional financeira mantida intacta.</span> 
+          O pico de dezembro (R$ 13,8 Mi) reflete a concentração de fechamentos de exercício. 
+          <span class="text-white">Lançamentos: 8.621 NFs (+3,7%)</span> processadas ao longo do ano.
+        </div>
+      </div>
+
+      <!-- Top 5 Fornecedores -->
+      <div class="section rounded-xl p-5" style="border: 1px solid rgba(0, 184, 212, 0.2);">
+        <div class="text-base font-semibold text-white mb-4">Top 5 Fornecedores | 2025</div>
+        
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="progress-bar flex-1">
+              <div class="progress-fill bg-green" style="width: 100%;"></div>
+            </div>
+            <div class="text-sm font-bold green w-20 text-right">R$ 7,63M</div>
+            <div class="text-xs text-sub w-44 truncate">PLUS VIAGENS E TURISMO</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="progress-bar flex-1">
+              <div class="progress-fill bg-blue" style="width: 90%;"></div>
+            </div>
+            <div class="text-sm font-bold green w-20 text-right">R$ 6,88M</div>
+            <div class="text-xs text-sub w-44 truncate">ANESTHECARE</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="progress-bar flex-1">
+              <div class="progress-fill" style="width: 77%; background: rgba(122, 155, 184, 0.7);"></div>
+            </div>
+            <div class="text-sm font-bold green w-20 text-right">R$ 5,90M</div>
+            <div class="text-xs text-sub w-44 truncate">TICKET ACCOR SERVICES</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="progress-bar flex-1">
+              <div class="progress-fill" style="width: 65%; background: rgba(122, 155, 184, 0.6);"></div>
+            </div>
+            <div class="text-sm font-bold green w-20 text-right">R$ 4,98M</div>
+            <div class="text-xs text-sub w-44 truncate">JACKSON BRANDÃO LOPES</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="progress-bar flex-1">
+              <div class="progress-fill" style="width: 58%; background: rgba(122, 155, 184, 0.5);"></div>
+            </div>
+            <div class="text-sm font-bold green w-20 text-right">R$ 4,45M</div>
+            <div class="text-xs text-sub w-44 truncate">TDM</div>
+          </div>
+        </div>
+
+        <!-- Concentração -->
+        <div class="mt-5 pt-4" style="border-top: 1px solid rgba(255,255,255,0.1);">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="text-xs text-label">CONCENTRAÇÃO DE CARTEIRA</span>
+          </div>
+          <div class="text-xs text-sub mb-2">Top 3 fornecedores = 14,5% do valor</div>
+          <div class="card rounded-lg p-2" style="background: rgba(240, 184, 0, 0.1);">
+            <div class="text-xs yellow font-medium text-center">⚠️ Ação: Gestão de Risco Prioritária</div>
+            <div class="text-xs text-sub text-center mt-1">80% do valor concentrado em poucos fornecedores</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTRATOS E SELEÇÕES PÚBLICAS -->
+    <div class="grid grid-cols-2 gap-4">
+      <!-- Impacto Ciclo Quinquenal -->
+      <div class="section rounded-xl p-5" style="border: 1px solid rgba(0, 184, 212, 0.2);">
+        <div class="text-base font-semibold text-white mb-4">Impacto do Ciclo de Renovações Quinquenais</div>
+        
+        <div class="grid grid-cols-2 gap-4 mb-4">
+          <div class="card rounded-lg p-3 text-center">
+            <div class="text-xs text-label mb-1">2024 (Renovação Massiva)</div>
+            <div class="text-2xl font-bold blue">387</div>
+            <div class="text-xs text-sub">novos contratos</div>
+          </div>
+          <div class="card rounded-lg p-3 text-center">
+            <div class="text-xs text-label mb-1">2025 (Ano Corrente)</div>
+            <div class="text-2xl font-bold blue">147</div>
+            <div class="text-xs text-sub">novos contratos</div>
+          </div>
+        </div>
+
+        <div class="card rounded-lg p-3" style="background: rgba(0, 184, 212, 0.1);">
+          <div class="text-xs text-sub leading-relaxed">
+            <strong class="blue">Análise de Ciclo:</strong> A redução de 62% no volume de novos contratos não indica queda de performance, mas reflete o ciclo natural após 2024, ano em que ~200 contratos de PJ completaram 5 anos e foram renovados simultaneamente.
+          </div>
+        </div>
+
+        <div class="mt-4 pt-4" style="border-top: 1px solid rgba(255,255,255,0.1);">
+          <div class="flex justify-between items-center">
+            <div>
+              <div class="text-xs text-label">TOTAL CONTRATOS 2025</div>
+              <div class="text-2xl font-bold text-white">537</div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-label">VALOR EM CARTEIRA</div>
+              <div class="text-2xl font-bold green">R$ 222,7M</div>
+            </div>
+          </div>
+          <div class="mt-2 text-xs text-sub">
+            Composição: 390 pré-existentes + 147 novos assinados
+          </div>
+        </div>
+      </div>
+
+      <!-- Funil de Eficiência Seleções -->
+      <div class="section rounded-xl p-5" style="border: 1px solid rgba(240, 184, 0, 0.2);">
+        <div class="text-base font-semibold text-white mb-4">Funil de Eficiência | Seleções Públicas 2025</div>
+        
+        <!-- Status das Seleções -->
+        <div class="grid grid-cols-3 gap-2 text-center mb-4">
+          <div class="rounded-lg p-2" style="background: rgba(0, 212, 170, 0.15);">
+            <div class="text-xl font-bold green">32</div>
+            <div class="text-xs text-sub">Homologadas</div>
+            <div class="text-xs green font-medium">60,4%</div>
+          </div>
+          <div class="rounded-lg p-2" style="background: rgba(255, 71, 87, 0.15);">
+            <div class="text-xl font-bold pink">9</div>
+            <div class="text-xs text-sub">Fracassadas</div>
+            <div class="text-xs pink font-medium">17,0%</div>
+          </div>
+          <div class="rounded-lg p-2" style="background: rgba(240, 184, 0, 0.15);">
+            <div class="text-xl font-bold yellow">5</div>
+            <div class="text-xs text-sub">Anuladas</div>
+            <div class="text-xs yellow font-medium">9,4%</div>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2 text-center mb-4">
+          <div class="rounded-lg p-2" style="background: rgba(168, 85, 247, 0.15);">
+            <div class="text-xl font-bold purple">4</div>
+            <div class="text-xs text-sub">Desertas</div>
+            <div class="text-xs purple font-medium">7,5%</div>
+          </div>
+          <div class="rounded-lg p-2" style="background: rgba(255, 149, 0, 0.15);">
+            <div class="text-xl font-bold orange">2</div>
+            <div class="text-xs text-sub">Revogadas</div>
+            <div class="text-xs orange font-medium">3,8%</div>
+          </div>
+          <div class="rounded-lg p-2" style="background: rgba(0, 184, 212, 0.15);">
+            <div class="text-xl font-bold blue">1</div>
+            <div class="text-xs text-sub">Em Execução</div>
+            <div class="text-xs blue font-medium">1,9%</div>
+          </div>
+        </div>
+
+        <!-- Causas de Insucesso -->
+        <div class="card rounded-lg p-3" style="background: rgba(255, 71, 87, 0.1);">
+          <div class="text-xs font-semibold pink mb-2">DIAGNÓSTICO: CAUSAS DE INSUCESSO</div>
+          <ul class="text-xs text-sub space-y-1">
+            <li>• Propostas acima do estimado</li>
+            <li>• Condições e escopo não atrativos</li>
+            <li>• Inconsistências no TR (5 casos)</li>
+            <li>• Média 1,36 empresas/licitação</li>
+          </ul>
+        </div>
+
+        <!-- Por Segmento -->
+        <div class="mt-3 text-xs text-sub">
+          <span class="font-medium text-white">Por Segmento:</span> Serviços Terceiro PJ (49%) | Equip. Permanente (23%) | Informática (8%)
+        </div>
+      </div>
+    </div>
+
+    <!-- DESTAQUE: TEMPO MÉDIO -->
+    <div class="section rounded-xl p-5" style="border: 1px solid rgba(0, 212, 170, 0.3); background: linear-gradient(135deg, rgba(0, 212, 170, 0.05) 0%, rgba(13, 33, 55, 0.6) 100%);">
+      <div class="flex items-center justify-between">
+        <div>
+          <div class="text-xs text-label mb-2">🏆 GRANDE DESTAQUE DE 2025</div>
+          <h2 class="text-xl font-bold text-white mb-1">Redução do Tempo das Seleções Públicas</h2>
+          <p class="text-sm text-sub">Chegada até a homologação: de 56,1 para 44,5 dias</p>
+        </div>
+        <div class="flex items-center gap-6">
+          <div class="text-center">
+            <div class="text-4xl font-bold purple">44,5</div>
+            <div class="text-sm text-sub">dias (atual)</div>
+          </div>
+          <div class="text-3xl green">↓</div>
+          <div class="text-center">
+            <div class="text-2xl font-bold green">-20,7%</div>
+            <div class="text-sm text-sub">redução</div>
+          </div>
+          <div class="text-center px-4 py-2 rounded-lg" style="background: rgba(168, 85, 247, 0.2);">
+            <div class="text-xs text-label">META 2026</div>
+            <div class="text-2xl font-bold purple">42</div>
+            <div class="text-xs text-sub">dias</div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-4 pt-4 text-xs text-sub" style="border-top: 1px solid rgba(255,255,255,0.1);">
+        <strong class="green">Distribuição 2025:</strong> 57% dos processos finalizados em até 42 dias (meta) | Foco para 2026: manter trajetória de melhoria
+      </div>
+    </div>
+
+    <!-- SÍNTESE EXECUTIVA -->
+    <section class="section rounded-xl p-5" style="border: 1px solid rgba(0, 184, 212, 0.2);">
+      <div class="flex items-center gap-3 mb-5">
+        <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: linear-gradient(135deg, #00b8d4, #a855f7);">
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+        </div>
+        <h2 class="text-lg font-semibold text-white">Síntese Executiva 2025</h2>
+      </div>
+
+      <div class="grid grid-cols-3 gap-4">
+        <!-- Resultados Positivos -->
+        <div class="rounded-lg p-4" style="background: rgba(0, 212, 170, 0.08); border: 1px solid rgba(0, 212, 170, 0.25);">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-sm font-semibold green">✅ RESULTADOS POSITIVOS</span>
+          </div>
+          <ul class="space-y-2 text-sm text-white">
+            <li class="flex gap-2"><span class="green">•</span> R$ 97,2 Mi processados pelo setor (+10%)</li>
+            <li class="flex gap-2"><span class="green">•</span> 8.621 lançamentos de NFs (+3,7%)</li>
+            <li class="flex gap-2"><span class="green">•</span> Tempo médio reduziu 20,7% (44,5 dias)</li>
+            <li class="flex gap-2"><span class="green">•</span> Carteira mantida: R$ 222,7M em 537 contratos</li>
+            <li class="flex gap-2"><span class="green">•</span> Capacidade operacional intacta</li>
+          </ul>
+        </div>
+
+        <!-- Pontos de Atenção -->
+        <div class="rounded-lg p-4" style="background: rgba(240, 184, 0, 0.08); border: 1px solid rgba(240, 184, 0, 0.25);">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-sm font-semibold yellow">⚠️ PONTOS DE ATENÇÃO</span>
+          </div>
+          <ul class="space-y-2 text-sm text-white">
+            <li class="flex gap-2"><span class="yellow">•</span> Queda na taxa de sucesso: 60,4% (-28,8 p.p.)</li>
+            <li class="flex gap-2"><span class="yellow">•</span> 9 Seleções Públicas Fracassadas</li>
+            <li class="flex gap-2"><span class="yellow">•</span> Redução de contratos novos (ciclo esperado)</li>
+            <li class="flex gap-2"><span class="yellow">•</span> Concentração em poucos fornecedores</li>
+            <li class="flex gap-2"><span class="yellow">•</span> Pesquisas de preços defasadas</li>
+          </ul>
+        </div>
+
+        <!-- Ações Prioritárias -->
+        <div class="rounded-lg p-4" style="background: rgba(168, 85, 247, 0.08); border: 1px solid rgba(168, 85, 247, 0.25);">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-sm font-semibold purple">💡 AÇÕES PRIORITÁRIAS 2026</span>
+          </div>
+          <ul class="space-y-2 text-sm text-white">
+            <li class="flex gap-2"><span class="purple">1.</span> Aprimorar pesquisas de preços</li>
+            <li class="flex gap-2"><span class="purple">2.</span> Estruturar setor para acréscimo de demanda</li>
+            <li class="flex gap-2"><span class="purple">3.</span> Otimizar processos (meta: 42 dias)</li>
+            <li class="flex gap-2"><span class="purple">4.</span> Automatizar lançamentos via arquivo .xml</li>
+            <li class="flex gap-2"><span class="purple">5.</span> Implantação do Sistema de Licitações</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- METAS ESTRATÉGICAS 2026 -->
+    <section class="section rounded-xl p-5" style="border: 1px solid rgba(168, 85, 247, 0.3);">
+      <div class="text-base font-semibold text-white mb-4">Diretrizes Estratégicas para 2026</div>
+      <div class="grid grid-cols-3 gap-4">
+        <div class="card rounded-lg p-4 text-center">
+          <div class="text-xs text-label mb-2">TAXA DE SUCESSO</div>
+          <div class="text-3xl font-bold yellow">≥ 70%</div>
+          <div class="text-xs text-sub mt-1">Atual: 60,4%</div>
+          <div class="text-xs purple mt-2">Foco: Fase preparatória</div>
+        </div>
+        <div class="card rounded-lg p-4 text-center">
+          <div class="text-xs text-label mb-2">TEMPO MÉDIO</div>
+          <div class="text-3xl font-bold green">≤ 42 dias</div>
+          <div class="text-xs text-sub mt-1">Atual: 44,5 dias</div>
+          <div class="text-xs purple mt-2">Manter trajetória</div>
+        </div>
+        <div class="card rounded-lg p-4 text-center">
+          <div class="text-xs text-label mb-2">INICIATIVAS</div>
+          <div class="text-sm text-white mt-2">
+            <div class="flex items-center gap-2 mb-1"><span class="green">●</span> Sistema de Licitações</div>
+            <div class="flex items-center gap-2 mb-1"><span class="green">●</span> Automação XML</div>
+            <div class="flex items-center gap-2"><span class="green">●</span> Capacitação TR</div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-4 pt-4 text-sm text-sub text-center" style="border-top: 1px solid rgba(255,255,255,0.1);">
+        <strong class="text-white">Conclusão:</strong> A COLIC manteve sua capacidade operacional financeira intacta em 2025 e atingiu um marco importante na redução do tempo de processamento. O foco para 2026 deve ser a <strong class="purple">qualificação da fase preparatória</strong> das licitações (pesquisa de preços e TR) para reverter a queda na taxa de sucesso.
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-3">
+      <div class="text-xs text-muted">
+        <strong>COLIC</strong> — Coordenação de Licitações e Contratos • FAPEX • Dados validados do modelo Power BI em 09/01/2026
+      </div>
+      <div class="text-xs text-dim mt-1">Critério Seleções: Ano extraído do código (AnoCOD) | Contratos: Vigentes em 2025 | Pagamentos: Setor COLIC</div>
+    </footer>
+
+  </div>
+</body>
+</html>
